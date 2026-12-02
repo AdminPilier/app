@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Groupe Pilier</title>
+<meta name="apple-mobile-web-app-title" content="Pilier">
+<meta name="theme-color" content="#FAF5EA">
+<meta name="robots" content="noindex, nofollow">
+<link rel="apple-touch-icon" href="https://lh3.googleusercontent.com/d/1B6Z1acvqaY7860iIBtKFWwDWpLA-6wBg=s180">
+<link rel="icon" type="image/png" href="https://lh3.googleusercontent.com/d/1B6Z1acvqaY7860iIBtKFWwDWpLA-6wBg=s180">
+<script>
+  // Lien de l'application (Google Apps Script)
+  var APP = 'https://script.google.com/macros/s/AKfycbx1Mu8l1EgAnAcrpLVoPPDG0JoelxNsyO28T8ouDNoEeYEkmvCskWy9DJpOq8VWQ9OVBg/exec';
+  // Depuis l'icône de l'écran d'accueil (adresse avec ?ouvrir) : on ouvre l'app tout de suite.
+  if (/[?&]ouvrir\b/.test(location.search)) location.replace(APP);
+</script>
+<style>
+  :root{--vert:#24453A;--creme:#FAF5EA;--encre:#1B2B25;--gris:#5A6B65;--bord:#E8E1D2}
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--creme);color:var(--encre);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;line-height:1.5}
+  main{max-width:440px;margin:0 auto;padding:48px 20px calc(32px + env(safe-area-inset-bottom));text-align:center}
+  img{width:96px;height:96px;border-radius:22px}
+  h1{color:var(--vert);font-size:24px;margin:16px 0 4px}
+  p{color:var(--gris);margin:0 0 24px}
+  ol{text-align:left;background:#fff;border:1px solid var(--bord);border-radius:16px;padding:16px 16px 16px 36px;margin:0 0 24px}
+  li{margin:6px 0}
+  a.btn{display:block;background:var(--vert);color:var(--creme);text-decoration:none;font-weight:600;
+    border-radius:12px;min-height:48px;line-height:48px}
+</style>
+</head>
+<body>
+<main>
+  <img src="https://lh3.googleusercontent.com/d/1B6Z1acvqaY7860iIBtKFWwDWpLA-6wBg=s192" alt="">
+  <h1>Groupe Pilier</h1>
+  <p>Gestion locative</p>
+  <ol>
+    <li>Touche le bouton <strong>Partager</strong> de Safari.</li>
+    <li>Choisis <strong>Sur l'écran d'accueil</strong>.</li>
+    <li>Touche <strong>Ajouter</strong>. L'icône Pilier ouvrira l'app directement.</li>
+  </ol>
+  <a class="btn" id="go" href="#">Ouvrir l'app</a>
+</main>
+<script>
+  document.getElementById('go').href = APP;
+  // L'adresse enregistrée par l'écran d'accueil sera celle-ci : elle ouvre l'app directement.
+  try { history.replaceState(null, '', location.pathname + '?ouvrir'); } catch (e) {}
+</script>
+</body>
+</html>
